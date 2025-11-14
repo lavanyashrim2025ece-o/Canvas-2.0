@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GadgetGuru – Product Details</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 font-sans">
+
+  <header class="bg-blue-600 text-white py-5 text-center text-3xl font-bold">
+    GadgetGuru – Product Details
+  </header>
+
+  <main class="max-w-3xl mx-auto bg-white mt-10 p-8 rounded-lg shadow-md text-center">
+    <div id="details" class="space-y-4 text-lg text-gray-700"></div>
+
+    <a href="products.html" class="inline-block mt-6 bg-blue-500 hover:bg-blue-700 text-white px-5 py-2 rounded">Back to Products</a>
+  </main>
+
+  <footer class="bg-gray-800 text-white text-center py-4 mt-10">
+    © 2025 GadgetGuru | All Rights Reserved
+  </footer>
+
+  <script>
+    // Display selected product details dynamically
+    const product = JSON.parse(localStorage.getItem("selectedProduct"));
+
+    if (product) {
+      document.getElementById("details").innerHTML = `
+        <img src="${product.image}" alt="${product.name}" class="mx-auto w-48 h-48 object-cover rounded-lg border">
+        <h2 class="text-2xl font-bold text-blue-600">${product.name}</h2>
+        <p><strong>Price:</strong> ₹${product.price}</p>
+        <p><strong>Rating:</strong> ⭐ ${product.rating}</p>
+        <p class="text-gray-600">${product.description}</p>
+      `;
+    } else {
+      document.getElementById("details").innerHTML = "<p>No product details found.</p>";
+    }
+  </script>
+</body>
+</html>

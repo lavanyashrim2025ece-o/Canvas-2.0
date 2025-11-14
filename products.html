@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GadgetGuru – Products</title>
+
+  <div class="space-x-6">
+      <a href="index.html" class="hover:underline">Home</a>
+      <a href="products.html" class="hover:underline">Products</a>
+      <a href="product-details.html" class="hover:underline">Details</a>
+    </div>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+  <header class="bg-blue-600 text-white py-5 text-center text-3xl font-bold">
+    GadgetGuru – Product Listing
+  </header>
+
+  <main class="max-w-6xl mx-auto p-8">
+    <div class="flex justify-between items-center mb-6">
+      <h2 class="text-2xl font-semibold text-gray-800">Available Gadgets</h2>
+      <div class="space-x-2">
+        <button onclick="sortByPrice()" class="bg-blue-500 hover:bg-blue-700 text-white px-4 py-2 rounded">Sort by Price</button>
+        <button onclick="sortByRating()" class="bg-green-500 hover:bg-green-700 text-white px-4 py-2 rounded">Sort by Rating</button>
+      </div>
+    </div>
+
+    <div id="productContainer" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+    <div class="text-center mt-8">
+      <a href="index.html" class="bg-gray-600 hover:bg-gray-800 text-white px-5 py-2 rounded">Back to Home</a>
+    </div>
+  </main>
+
+  <footer class="bg-gray-800 text-white text-center py-4 mt-10">
+    © 2025 GadgetGuru | All Rights Reserved
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
